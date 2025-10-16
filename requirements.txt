@@ -1,1 +1,13 @@
+numpy
 pandas
+matplotlib
+requests
+scikit-learn
+tensorflow
+keras
+torch
+accelerate
+diffusers
+transformers
+PySide6
+
