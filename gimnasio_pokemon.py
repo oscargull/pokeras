@@ -176,7 +176,7 @@ if __name__ == "__main__":
 
             # Intentar cargar los datos
             if gen == 0:
-                df = pd.read_csv("./data/all_gen_pokemon.csv")
+                df = pd.read_csv("./data/all_pokemon.csv")
             else:
                 df = pd.read_csv(f"./data/{gen}_gen_pokemon.csv")
             break  # datos cargados correctamente, salimos del bucle

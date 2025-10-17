@@ -5,14 +5,14 @@ import os
 
 gen_data = {
     1: {'limit': 151, 'offset': 0},
-    2: {'limit': 251, 'offset': 152},
-    3: {'limit': 386, 'offset': 252},
-    4: {'limit': 493, 'offset': 387},
-    5: {'limit': 649, 'offset': 494},
-    6: {'limit': 721, 'offset': 650},
-    7: {'limit': 809, 'offset': 722},
-    8: {'limit': 898, 'offset': 810},
-    9: {'limit': 1010, 'offset': 899},
+    2: {'limit': 100, 'offset': 151}, 
+    3: {'limit': 135, 'offset': 251},
+    4: {'limit': 107, 'offset': 386},
+    5: {'limit': 156, 'offset': 493},
+    6: {'limit': 72, 'offset': 649},
+    7: {'limit': 88, 'offset': 721},
+    8: {'limit': 89, 'offset': 809},
+    9: {'limit': 112, 'offset': 898},
     0: {'limit': 100000, 'offset': 0},  # todas las generaciones
 }
 
@@ -94,7 +94,7 @@ if __name__ == '__main__':
     os.makedirs('./data', exist_ok=True)
 
     if gen == 0:
-        df.to_csv("./data/all_gen_pokemon.csv", index=False)
+        df.to_csv("./data/all_pokemon.csv", index=False)
     else:
         df.to_csv(f"./data/{gen}_gen_pokemon.csv", index=False)
 
