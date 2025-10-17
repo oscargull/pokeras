@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# virtual environments
+pokeras_venv/
+venv/
+env/
+.venv/
+
+# project 
+data/
+models/
+.cache/
+huggingface/
+
+# os
+.DS_Store
+Thumbs.db
+
+# ide
+.vscode/
+.idea/
+
+# generated images
+pokemon_generated_*.png
+
+.git
