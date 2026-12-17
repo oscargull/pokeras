@@ -1,0 +1,19 @@
+README.md
+  s_3d29ce70929541::t_28479f77f5b018 13,17,31,51,53-59,62,145-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "52bdbb36bf1704581287ccfac366c9987de04af8",
+  "prompts": {},
+  "sessions": {
+    "s_3d29ce70929541": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a9e1b8d-ff07-4544-b992-229f2d37577c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
