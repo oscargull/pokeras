@@ -10,11 +10,11 @@ Un proyecto de machine learning de Pokemon que realiza predicciones básicas de 
 - **Efectividad de tipos**: Matriz de efectividad de 18 tipos
 - **Debug**: Detalles de cálculos de ataque
 
-###  Generación de Imágenes Pokemon
+### Generación de Imágenes Pokemon
 - **Generación IA**: integración de modelo pre-entrenado por Lambdalabs
 - **GUI**: Simple interfaz Qt con vista de imagen y autoguardado
 
-###  Gestión de Datos
+### Gestión de Datos
 - **Integración API**: Obtiene datos de Pokemon desde PokeApi
 - **Soporte de generaciones**: Maneja los datos por cada generacion
 - **Exportación CSV**: Guarda datos para su uso
@@ -28,7 +28,7 @@ Un proyecto de machine learning de Pokemon que realiza predicciones básicas de 
 
 1. **Clonar el repositorio**
    ```bash
-   git clone /oscargull/pokeras.git
+   git clone https://github.com/oscargull/pokeras.git
    cd pokeras
    ```
 
@@ -48,28 +48,18 @@ Un proyecto de machine learning de Pokemon que realiza predicciones básicas de 
    python hazte_con_todos.py
    ```
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
-```
-pokeras/
-├── 📄 main.py                    # programa principal de predicción de batallas
-├── 🧠 gimnasio_pokemon.py        # entrenamiento de red neuronal
-├── 📥 hazte_con_todos.py         # obtención de datos desde la API
-├── 🎨 image_diffusion.py         # generación de imágenes pokemon
-├── 📋 requirements.txt           # dependencias de python
-├── 📖 README.md                  
-├── 🚫 .gitignore                 
-├── 📁 data/                      # conjuntos de datos
-│   ├── all_pokemon.csv
-│   └── 1_gen_pokemon.csv
-├── 📁 models/                    # modelos entrenados
-│   ├── pokemon_battle_model_1_gen.keras
-│   └── pokemon_battle_model_all_gen.keras
-└── 📁 assets/                    # otros recursos
-    └── whos_that_pokemon.png
+```text
+main.py               predicción de batallas
+gimnasio_pokemon.py   entrenamiento de la red neuronal
+hazte_con_todos.py    descarga de datos desde PokeAPI
+image_diffusion.py    generación de imágenes
+data/                 un CSV por generación
+models/               modelos entrenados
 ```
 
-##  Uso
+## Uso
 
 ### Predicción de Batallas
 
@@ -152,5 +142,8 @@ Donde:
 - Experimentar con diferentes tipos de pokemon
 
 
----
- **¡UNA AVENTURA TE ESPERA!**
+## Ideas futuras
+
+- **Batallas completas simuladas**: más granularidad en las predicciones — predecir movimientos concretos, no solo tipos, para simular batallas completas turno a turno.
+- **Movimiento lateral del proyecto**: llevar el enfoque (stats + red neuronal + fórmula de daño) fuera de Pokemon, aplicando el mismo pipeline a otros juegos o sistemas de batalla, para que el proyecto crezca más allá de ser un gimmick de ML de Pokemon.
+- **Render web con NiceGUI**: sustituir la GUI actual con Qt (PySide6) por una interfaz web con NiceGUI u otra alternativa similar.
